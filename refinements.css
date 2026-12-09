@@ -1,0 +1,55 @@
+/* Final mobile legibility pass. Keep decorative tape within the canvas. */
+html,body{overflow-x:clip}
+.eyebrow,.mini-label,.photo-caption,.hero-bottom,.album-art-tag,.video-caption,.video-name small,.image-label,.ticket-note,.ticket-side,.booking span,footer>div{font-size:.75rem}
+.album-sticker span{font-size:.75rem;letter-spacing:.7px}
+.album-sticker{width:205px}
+.track>a,.text-link,.player-label,.next-list .eyebrow,.social-grid span,.social-links small{font-size:.875rem}
+.dock-info strong,.dock-info>span,.dock-toggle,.dock-mute{font-size:.875rem}
+.dock-stop{min-width:44px}
+.header-spotify{min-height:44px}
+.video-caption a{min-height:44px;display:inline-flex;align-items:center;font-size:.875rem}
+.video-caption{align-items:center}
+.track>a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:700px){
+  .header-spotify{font-size:.875rem}
+  .hero-eyebrow{font-size:.75rem;letter-spacing:1px}
+  .hero h1{margin-top:5px}
+  .hero-line{max-width:100%}
+  .album-sticker{top:73px;right:24px;width:116px;padding:10px}
+  .album-sticker span{font-size:.75rem;letter-spacing:0;white-space:normal}
+  .album-sticker strong{font-size:23px}
+  .album-sticker span:last-child{display:none}
+  .hero-actions .button,.hero-actions .text-link,.listen-info>.button,.compact .text-link,.track>a,.tracklist ol,.universe-copy .text-link,footer>button{font-size:.875rem}
+  .hero-bottom a,.eyebrow,.mini-label,.photo-caption,.video-name small,.album-art-tag,.image-label,.live-section>.eyebrow,.ticket-note,.social-grid span,.connect .eyebrow,.booking span,footer>div{font-size:.75rem}
+  .mini-label{letter-spacing:.6px;line-height:1.6}
+  .listen-info{display:block}
+  .listen-info h3{font-size:47px;margin:17px 0}
+  .listen-info>p,.album-copy>p:not(.eyebrow),.universe-copy>p:not(.eyebrow){font-size:1rem}
+  .listen-info>.button{width:100%}
+  .listen-info>p br{display:none}
+  .player-label{font-size:.875rem;letter-spacing:0}
+  .video-caption{font-size:.75rem;gap:12px;flex-wrap:wrap;padding-block:8px}
+  .video-caption a{font-size:.875rem}
+  .live-section .compact{flex-wrap:wrap}
+  .stamp{font-size:.75rem;letter-spacing:.5px}
+  .ticket-info p{font-size:.875rem;max-width:42%}
+  .ticket-note{line-height:1.6;text-align:center}
+  .social-links small{font-size:.875rem}
+  .music-dock{padding-inline:12px;gap:8px;min-height:82px}
+  .dock-art{width:40px;height:40px}
+  .dock-info strong,.dock-info>span,.dock-toggle{font-size:.875rem}
+  .dock-info>span{line-height:1.3}
+  .dock-toggle{padding-inline:10px;gap:5px}
+  .dock-stop{min-width:44px;flex-shrink:0}
+}
+@media(max-width:370px){
+  .album-sticker{top:75px;right:20px;width:103px;padding:8px}
+  .album-sticker strong{font-size:21px}
+  .hero-eyebrow{font-size:.75rem;letter-spacing:.5px}
+  .hero-actions .button{padding-inline:12px}
+  .ticket-info{display:grid;grid-template-columns:1fr;gap:8px}
+  .ticket-info h3,.ticket-info p{position:static;max-width:none;margin:0}
+  .ticket-info h3{font-size:30px;margin-top:12px}
+  .ticket-info .button{margin-top:14px}
+  .dock-toggle .toggle-label{display:none}
+}
